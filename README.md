@@ -11,12 +11,12 @@ User-Friendly Interface: Built with Streamlit for a seamless and interactive exp
 How It Works:
 
 
-![](images/pic1.png?raw=true)
+![How it works](pic1.png)
 
 
 
 Detailed Process Flow:
-![](images/pic2.png?raw=true) 
+![Detailed Process Flow](pic2.png) 
 
 
 
